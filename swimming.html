@@ -1,293 +1,175 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swimming · Lucas Fernández Vilanova</title>
+<meta name="description" content="Personal bests and race results of Lucas Fernández Vilanova, from Spanish national championships to NCAA Division II.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%233f8a7c'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='17' text-anchor='middle' fill='white'%3E%3E_%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="doc.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.3.2/css/flag-icons.min.css">
-<title>Swimming</title>
-
-<style>
-  .sw { --line: rgba(128,128,128,.35); }
-  .sw .muted { opacity: .65 } .sw .small { font-size: .85em }
-  .sw table { width: 100%; border-collapse: collapse; margin: 12px 0 24px; font-variant-numeric: tabular-nums }
-  .sw caption { text-align: left; font-weight: 600; padding-bottom: 6px }
-  .sw th, .sw td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top }
-  .sw thead th { border-bottom-width: 2px }
-  .sw tr.upcoming { opacity: .65; font-style: italic }
-  .sw .pb { border: 1px solid currentColor; border-radius: 4px; padding: 0 5px; font-size: .75em }
-  .sw .event { scroll-margin-top: 4.5rem }
-  .sw svg { width: 100%; max-width: 560px; height: auto } .sw svg .t { font-size: 11px; fill: currentColor }
-  .sw svg circle { fill: currentColor } .sw svg .muted { opacity: .65 }
-  .sw figure { margin: 0 0 16px }
-  .sw .picker { display: flex; gap: 8px; margin: 8px 0 }
-  .sw .picker button { font: inherit; color: inherit; background: transparent; border: 1px solid currentColor; border-radius: 999px; padding: 4px 16px; cursor: pointer }
-  .sw .picker button[aria-pressed="true"] { border-width: 2px; font-weight: 700 }
-  .sw .fi { margin-right: 4px }
-  .sw button:focus-visible, .sw a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px }
-  @media (max-width: 600px) {
-    .sw table.results thead { position: absolute; left: -9999px }
-    .sw table.results tr { display: block; padding: 8px 0; border-bottom: 1px solid var(--line) }
-    .sw table.results td { display: flex; gap: 8px; border: 0; padding: 2px 10px }
-    .sw table.results td::before { content: attr(data-label); min-width: 4.5em; opacity: .65 }
-  }
-</style>
-
 </head>
 <body>
-  <div class="topnav">
-    <a href="index.html">Home</a>
-    <a href="publications.html">Research</a>
-    <!-- <a href="awards.html">Achievements</a> -->
-    <a href="swimming.html">Swimming</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="index.html">lucas<b>@</b>home</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">home</a>
+      <a href="publications.html">research</a>
+      <a href="swimming.html" aria-current="page">swimming</a>
+    </nav>
   </div>
+</header>
 
+<main>
 
-
-<main class="container sw">
-
+<p class="path">swimming</p>
 <h1>Swimming</h1>
 
-<p class="muted small">
-  <b>LCM:</b> long course meters. <br>
-  <b>SCM:</b> short course meters. <br>
-  <b>SCY:</b> short course yards. <br>
-  <b>PB:</b> best in that course.<br>
-  <span><b>External links:</b> 
-      <a href="https://www.swimcloud.com/swimmer/217070/">
-        Swimcloud
-      </a>
-      ·
-      <a href="https://www.swimrankings.net/index.php?page=athleteDetail&athleteId=4082438">
-        Swimranking
-      </a> 
-  </span>
-</p>
+<div class="legend">
+  <span><b>LCM</b> long course metres</span>
+  <span><b>SCM</b> short course metres</span>
+  <span><b>SCY</b> short course yards</span>
+  <span><b>PB</b> best time in that course</span>
+</div>
+<p class="muted small" style="margin:14px 0 0">Full history on
+  <a href="https://www.swimcloud.com/swimmer/217070/">Swimcloud</a> and
+  <a href="https://www.swimrankings.net/index.php?page=athleteDetail&amp;athleteId=4082438">Swimrankings</a>.</p>
 
-<br>
-
-<h2>Personal bests by course</h2>
-  <table class="matrix">
-    <thead><tr><th scope="col">Event</th><th scope="col">LCM</th><th scope="col">SCM</th><th scope="col">SCY</th></tr></thead><tbody>
-    <tr><th scope="row"><a href="#back200">200m Backstroke</a></th><td>2:03.83</td><td>1:59.60</td><td>1:45.94</td></tr>
-    <tr><th scope="row"><a href="#back100">100m Backstroke</a></th><td>57.22</td><td>55.16</td><td>49.87</td></tr>
-    <tr><th scope="row"><a href="#back50">50m Backstroke</a></th><td>27.39</td><td>26.49</td><td>23.34</td></tr>
-    <tr><th scope="row"><a href="#free100">100m Freestyle</a></th><td>53.04</td><td>51.04</td><td><span class="muted">&ndash;</span></td></tr>
-    <tr><th scope="row"><a href="#free50">50m Freestyle</a></th><td>24.62</td><td>23.76</td><td>20.91</td></tr>
-    </tbody>
-  </table>
-
-<br>
+<h2>Personal bests</h2>
+<div class="table-wrap">
+<table class="pbs">
+  <thead><tr><th scope="col">Event</th><th scope="col">LCM</th><th scope="col">SCM</th><th scope="col">SCY</th></tr></thead>
+  <tbody>
+<tr><th scope="row"><a href="#back200">200m Backstroke</a></th><td>2:03.83</td><td>1:59.60</td><td>1:45.94</td></tr>
+<tr><th scope="row"><a href="#back100">100m Backstroke</a></th><td>57.22</td><td>55.16</td><td>49.87</td></tr>
+<tr><th scope="row"><a href="#back50">50m Backstroke</a></th><td>27.39</td><td>26.49</td><td>23.34</td></tr>
+<tr><th scope="row"><a href="#free100">100m Freestyle</a></th><td>53.04</td><td>51.04</td><td>–</td></tr>
+<tr><th scope="row"><a href="#free50">50m Freestyle</a></th><td>24.62</td><td>23.76</td><td>20.91</td></tr>
+  </tbody>
+</table>
+</div>
 
 <h2>Results by event</h2>
-<section id="back200" class="event">
+<div class="filters" role="group" aria-label="Filter by course" id="filters" hidden>
+  <span class="label">course:</span>
+  <button type="button" data-f="all" aria-pressed="true">all</button>
+  <button type="button" data-f="LCM" aria-pressed="false">LCM</button>
+  <button type="button" data-f="SCM" aria-pressed="false">SCM</button>
+  <button type="button" data-f="SCY" aria-pressed="false">SCY</button>
+</div>
+<section id="back200" class="event" data-event>
   <h3>200m Backstroke</h3>
+  <div class="table-wrap">
   <table class="results">
-    <thead>
-    <tr>
-      <th scope="col">Year</th>
-      <th scope="col">Meet</th>
-      <th scope="col">Course</th>
-      <th scope="col">Place</th>
-      <th scope="col">Time</th>
-      <th scope="col">Level</th>
-    </tr>
-    </thead>
+    <thead><tr><th scope="col">Year</th><th scope="col">Meet</th><th scope="col">Course</th><th scope="col">Place</th><th scope="col">Time</th><th scope="col">Level</th></tr></thead>
     <tbody>
-
-<!--<tr class="upcoming"><td data-label="Year">2027</td>
-  <td data-label="Meet"><span class="fi fi-hu" role="img" aria-label="Hungary"></span> World Cup Masters Championships<span class="muted small"> &middot; Budapest</span></td>
-  <td data-label="Course">&ndash;</td><td data-label="Place">&ndash;</td>
-  <td data-label="Time">Upcoming</td>
-  <td data-label="Level">Masters</td></tr>
-<tr class="upcoming"><td data-label="Year">2027</td>
-  <td data-label="Meet"><span class="fi fi-ch" role="img" aria-label="Switzerland"></span> Swiss Masters Championships<span class="muted small"> &middot; TBD</span></td>
-  <td data-label="Course">&ndash;</td><td data-label="Place">&ndash;</td>
-  <td data-label="Time">Upcoming</td>
-  <td data-label="Level">Masters</td></tr>-->
-<tr><td data-label="Year">2014</td>
-  <td data-label="Meet"><span class="fi fi-us" role="img" aria-label="United States"></span> NCAA Division II Championships<span class="muted small"> &middot; Geneva, Ohio</span></td>
-  <td data-label="Course">SCY</td><td data-label="Place">10th</td>
-  <td data-label="Time">1:45.94 <b class="pb" title="Personal best in this course">PB</b></td>
-  <td data-label="Level">National</td></tr>
-<tr><td data-label="Year">2013</td>
-  <td data-label="Meet"><span class="fi fi-us" role="img" aria-label="United States"></span> NCAA Division II Championships<span class="muted small"> &middot; Birmingham, Alabama</span></td>
-  <td data-label="Course">SCY</td><td data-label="Place">10th</td>
-  <td data-label="Time">1:47.14</td>
-  <td data-label="Level">National</td></tr>
-<tr><td data-label="Year">2013</td>
-  <td data-label="Meet"><span class="fi fi-us" role="img" aria-label="United States"></span> GLIAC Championships<span class="muted small"> &middot; Canton, Ohio</span></td>
-  <td data-label="Course">SCY</td><td data-label="Place">1st</td>
-  <td data-label="Time">1:46.67</td>
-  <td data-label="Level">Regional</td></tr>
-<tr><td data-label="Year">2012</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Spanish National Championship<span class="muted small"> &middot; Terrassa</span></td>
-  <td data-label="Course">LCM</td><td data-label="Place">2nd</td>
-  <td data-label="Time">2:03.83 <b class="pb" title="Personal best in this course">PB</b></td>
-  <td data-label="Level">National</td></tr>
-<tr><td data-label="Year">2012</td>
-  <td data-label="Meet"><span class="fi fi-us" role="img" aria-label="United States"></span> NCAA Division II Championships<span class="muted small"> &middot; Mansfield, Texas</span></td>
-  <td data-label="Course">SCY</td><td data-label="Place">6th</td>
-  <td data-label="Time">1:47.40</td>
-  <td data-label="Level">National</td></tr>
-<tr><td data-label="Year">2012</td>
-  <td data-label="Meet"><span class="fi fi-us" role="img" aria-label="United States"></span> GLIAC Championships<span class="muted small"> &middot; Jenison, Michigan</span></td>
-  <td data-label="Course">SCY</td><td data-label="Place">1st</td>
-  <td data-label="Time">1:47.91</td>
-  <td data-label="Level">Regional</td></tr>
-<tr><td data-label="Year">2011</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Spanish National Championship<span class="muted small"> &middot; Mataró</span></td>
-  <td data-label="Course">LCM</td><td data-label="Place">7th</td>
-  <td data-label="Time">2:06.34</td>
-  <td data-label="Level">National</td></tr>
-<tr><td data-label="Year">2011</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Spanish National Championship<span class="muted small"> &middot; Madrid</span></td>
-  <td data-label="Course">SCM</td><td data-label="Place">8th</td>
-  <td data-label="Time">1:59.93</td>
-  <td data-label="Level">National</td></tr>
-<tr><td data-label="Year">2011</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Trofeo Ciudad de Zaragoza<span class="muted small"> &middot; Zaragoza</span></td>
-  <td data-label="Course">LCM</td><td data-label="Place">&ndash;</td>
-  <td data-label="Time">2:10.43</td>
-  <td data-label="Level">Regional</td></tr>
-<tr><td data-label="Year">2010</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Spanish National Championship<span class="muted small"> &middot; Barcelona</span></td>
-  <td data-label="Course">LCM</td><td data-label="Place">8th</td>
-  <td data-label="Time">2:07.34</td>
-  <td data-label="Level">National</td></tr>
-<tr><td data-label="Year">2010</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Spanish Open Championship<span class="muted small"> &middot; Málaga</span></td>
-  <td data-label="Course">LCM</td><td data-label="Place">&ndash;</td>
-  <td data-label="Time">2:09.95</td>
-  <td data-label="Level">National</td></tr>
-<tr><td data-label="Year">2010</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Spanish National Championship<span class="muted small"> &middot; P. Mallorca</span></td>
-  <td data-label="Course">SCM</td><td data-label="Place">8th</td>
-  <td data-label="Time">1:59.60 <b class="pb" title="Personal best in this course">PB</b></td>
-  <td data-label="Level">National</td></tr>
+<tr data-course="SCY"><td class="yr">2014</td><td class="meet"><span class="fi fi-us" role="img" aria-label="United States"></span>NCAA Division II Championships<span class="loc">Geneva, Ohio</span></td><td class="crs">SCY</td><td class="pl">10th</td><td class="time">1:45.94<span class="pbtag" title="Personal best in this course">PB</span></td><td class="lvl">National</td></tr>
+<tr data-course="SCY"><td class="yr">2013</td><td class="meet"><span class="fi fi-us" role="img" aria-label="United States"></span>NCAA Division II Championships<span class="loc">Birmingham, Alabama</span></td><td class="crs">SCY</td><td class="pl">10th</td><td class="time">1:47.14</td><td class="lvl">National</td></tr>
+<tr data-course="SCY"><td class="yr">2013</td><td class="meet"><span class="fi fi-us" role="img" aria-label="United States"></span>GLIAC Championships<span class="loc">Canton, Ohio</span></td><td class="crs">SCY</td><td class="pl">1st</td><td class="time">1:46.67</td><td class="lvl">Regional</td></tr>
+<tr data-course="LCM"><td class="yr">2012</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Spanish National Championship<span class="loc">Terrassa</span></td><td class="crs">LCM</td><td class="pl">2nd</td><td class="time">2:03.83<span class="pbtag" title="Personal best in this course">PB</span></td><td class="lvl">National</td></tr>
+<tr data-course="SCY"><td class="yr">2012</td><td class="meet"><span class="fi fi-us" role="img" aria-label="United States"></span>NCAA Division II Championships<span class="loc">Mansfield, Texas</span></td><td class="crs">SCY</td><td class="pl">6th</td><td class="time">1:47.40</td><td class="lvl">National</td></tr>
+<tr data-course="SCY"><td class="yr">2012</td><td class="meet"><span class="fi fi-us" role="img" aria-label="United States"></span>GLIAC Championships<span class="loc">Jenison, Michigan</span></td><td class="crs">SCY</td><td class="pl">1st</td><td class="time">1:47.91</td><td class="lvl">Regional</td></tr>
+<tr data-course="LCM"><td class="yr">2011</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Spanish National Championship<span class="loc">Mataró</span></td><td class="crs">LCM</td><td class="pl">7th</td><td class="time">2:06.34</td><td class="lvl">National</td></tr>
+<tr data-course="SCM"><td class="yr">2011</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Spanish National Championship<span class="loc">Madrid</span></td><td class="crs">SCM</td><td class="pl">8th</td><td class="time">1:59.93</td><td class="lvl">National</td></tr>
+<tr data-course="LCM"><td class="yr">2011</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Trofeo Ciudad de Zaragoza<span class="loc">Zaragoza</span></td><td class="crs">LCM</td><td class="pl">–</td><td class="time">2:10.43</td><td class="lvl">Regional</td></tr>
+<tr data-course="LCM"><td class="yr">2010</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Spanish National Championship<span class="loc">Barcelona</span></td><td class="crs">LCM</td><td class="pl">8th</td><td class="time">2:07.34</td><td class="lvl">National</td></tr>
+<tr data-course="LCM"><td class="yr">2010</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Spanish Open Championship<span class="loc">Málaga</span></td><td class="crs">LCM</td><td class="pl">–</td><td class="time">2:09.95</td><td class="lvl">National</td></tr>
+<tr data-course="SCM"><td class="yr">2010</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Spanish National Championship<span class="loc">P. Mallorca</span></td><td class="crs">SCM</td><td class="pl">8th</td><td class="time">1:59.60<span class="pbtag" title="Personal best in this course">PB</span></td><td class="lvl">National</td></tr>
     </tbody>
   </table>
+  <div class="empty-note">No results in this course.</div>
+  </div>
 </section>
-
-<section id="back100" class="event">
-<h3>100m Backstroke</h3>
-<table class="results"><thead><tr><th scope="col">Year</th><th scope="col">Meet</th><th scope="col">Course</th><th scope="col">Place</th><th scope="col">Time</th><th scope="col">Level</th></tr></thead><tbody>
-<tr><td data-label="Year">2013</td>
-  <td data-label="Meet"><span class="fi fi-us" role="img" aria-label="United States"></span> NCAA Division II Championships<span class="muted small"> &middot; Birmingham, Alabama</span></td>
-  <td data-label="Course">SCY</td><td data-label="Place">6th</td>
-  <td data-label="Time">49.87 <b class="pb" title="Personal best in this course">PB</b> <span class="muted small">(relay)</span></td>
-  <td data-label="Level">National</td></tr>
-<tr><td data-label="Year">2012</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Spanish National Championship<span class="muted small"> &middot; Terrassa</span></td>
-  <td data-label="Course">LCM</td><td data-label="Place">&ndash;</td>
-  <td data-label="Time">57.22 <b class="pb" title="Personal best in this course">PB</b></td>
-  <td data-label="Level">National</td></tr>
-<tr><td data-label="Year">2011</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Spanish National Championship<span class="muted small"> &middot; Madrid</span></td>
-  <td data-label="Course">SCM</td><td data-label="Place">&ndash;</td>
-  <td data-label="Time">55.16 <b class="pb" title="Personal best in this course">PB</b></td>
-  <td data-label="Level">National</td></tr>
-<tr><td data-label="Year">2009</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Spanish National Championship<span class="muted small"> &middot; Las Palmas</span></td>
-  <td data-label="Course">LCM</td><td data-label="Place">&ndash;</td>
-  <td data-label="Time">59.51</td>
-  <td data-label="Level">National</td></tr>
-<tr><td data-label="Year">2008</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Spanish Junior Championship<span class="muted small"> &middot; Gijón</span></td>
-  <td data-label="Course">SCM</td><td data-label="Place">&ndash;</td>
-  <td data-label="Time">59.06</td>
-  <td data-label="Level">National</td></tr>
-</tbody>
-</table>
+<section id="back100" class="event" data-event>
+  <h3>100m Backstroke</h3>
+  <div class="table-wrap">
+  <table class="results">
+    <thead><tr><th scope="col">Year</th><th scope="col">Meet</th><th scope="col">Course</th><th scope="col">Place</th><th scope="col">Time</th><th scope="col">Level</th></tr></thead>
+    <tbody>
+<tr data-course="SCY"><td class="yr">2013</td><td class="meet"><span class="fi fi-us" role="img" aria-label="United States"></span>NCAA Division II Championships<span class="loc">Birmingham, Alabama</span></td><td class="crs">SCY</td><td class="pl">6th</td><td class="time">49.87<span class="pbtag" title="Personal best in this course">PB</span><span class="relay">(relay)</span></td><td class="lvl">National</td></tr>
+<tr data-course="LCM"><td class="yr">2012</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Spanish National Championship<span class="loc">Terrassa</span></td><td class="crs">LCM</td><td class="pl">–</td><td class="time">57.22<span class="pbtag" title="Personal best in this course">PB</span></td><td class="lvl">National</td></tr>
+<tr data-course="SCM"><td class="yr">2011</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Spanish National Championship<span class="loc">Madrid</span></td><td class="crs">SCM</td><td class="pl">–</td><td class="time">55.16<span class="pbtag" title="Personal best in this course">PB</span></td><td class="lvl">National</td></tr>
+<tr data-course="LCM"><td class="yr">2009</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Spanish National Championship<span class="loc">Las Palmas</span></td><td class="crs">LCM</td><td class="pl">–</td><td class="time">59.51</td><td class="lvl">National</td></tr>
+<tr data-course="SCM"><td class="yr">2008</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Spanish Junior Championship<span class="loc">Gijón</span></td><td class="crs">SCM</td><td class="pl">–</td><td class="time">59.06</td><td class="lvl">National</td></tr>
+    </tbody>
+  </table>
+  <div class="empty-note">No results in this course.</div>
+  </div>
 </section>
-
-
-<section id="back50" class="event">
-<h3>50m Backstroke</h3>
-<table class="results"><thead><tr><th scope="col">Year</th><th scope="col">Meet</th><th scope="col">Course</th><th scope="col">Place</th><th scope="col">Time</th><th scope="col">Level</th></tr></thead><tbody>
-<!--<tr class="upcoming"><td data-label="Year">2027</td>
-  <td data-label="Meet"><span class="fi fi-ch" role="img" aria-label="Switzerland"></span> Masters Sprintnacht<span class="muted small"> &middot; Winterthur</span></td>
-  <td data-label="Course">SCM</td><td data-label="Place">&ndash;</td>
-  <td data-label="Time">Upcoming</td>
-  <td data-label="Level">Masters</td></tr>-->
-<tr><td data-label="Year">2013</td>
-  <td data-label="Meet"><span class="fi fi-us" role="img" aria-label="United States"></span> GLIAC Championships<span class="muted small"> &middot; Canton, Ohio</span></td>
-  <td data-label="Course">SCY</td><td data-label="Place">2nd</td>
-  <td data-label="Time">23.34 <b class="pb" title="Personal best in this course">PB</b> <span class="muted small">(relay)</span></td>
-  <td data-label="Level">Regional</td></tr>
-<tr><td data-label="Year">2012</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Spanish National Championship<span class="muted small"> &middot; Terrassa</span></td>
-  <td data-label="Course">LCM</td><td data-label="Place">&ndash;</td>
-  <td data-label="Time">27.39 <b class="pb" title="Personal best in this course">PB</b></td>
-  <td data-label="Level">National</td></tr>
-<tr><td data-label="Year">2009</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Copa de Clubs Division II<span class="muted small"> &middot; Madrid</span></td>
-  <td data-label="Course">SCM</td><td data-label="Place">&ndash;</td>
-  <td data-label="Time">26.49 <b class="pb" title="Personal best in this course">PB</b></td>
-  <td data-label="Level">Regional</td></tr>
-<tr><td data-label="Year">2008</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Cto. España por Comunidades Autónomas<span class="muted small"> &middot; Valladolid</span></td>
-  <td data-label="Course">SCM</td><td data-label="Place">&ndash;</td>
-  <td data-label="Time">28.38</td>
-  <td data-label="Level">National</td></tr>
-</tbody>
-</table>
+<section id="back50" class="event" data-event>
+  <h3>50m Backstroke</h3>
+  <div class="table-wrap">
+  <table class="results">
+    <thead><tr><th scope="col">Year</th><th scope="col">Meet</th><th scope="col">Course</th><th scope="col">Place</th><th scope="col">Time</th><th scope="col">Level</th></tr></thead>
+    <tbody>
+<tr data-course="SCY"><td class="yr">2013</td><td class="meet"><span class="fi fi-us" role="img" aria-label="United States"></span>GLIAC Championships<span class="loc">Canton, Ohio</span></td><td class="crs">SCY</td><td class="pl">2nd</td><td class="time">23.34<span class="pbtag" title="Personal best in this course">PB</span><span class="relay">(relay)</span></td><td class="lvl">Regional</td></tr>
+<tr data-course="LCM"><td class="yr">2012</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Spanish National Championship<span class="loc">Terrassa</span></td><td class="crs">LCM</td><td class="pl">–</td><td class="time">27.39<span class="pbtag" title="Personal best in this course">PB</span></td><td class="lvl">National</td></tr>
+<tr data-course="SCM"><td class="yr">2009</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Copa de Clubs Division II<span class="loc">Madrid</span></td><td class="crs">SCM</td><td class="pl">–</td><td class="time">26.49<span class="pbtag" title="Personal best in this course">PB</span></td><td class="lvl">Regional</td></tr>
+<tr data-course="SCM"><td class="yr">2008</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Cto. España por Comunidades Autónomas<span class="loc">Valladolid</span></td><td class="crs">SCM</td><td class="pl">–</td><td class="time">28.38</td><td class="lvl">National</td></tr>
+    </tbody>
+  </table>
+  <div class="empty-note">No results in this course.</div>
+  </div>
 </section>
-
-<section id="free100" class="event">
-<h3>100m Freestyle</h3>
-<table class="results"><thead><tr><th scope="col">Year</th><th scope="col">Meet</th><th scope="col">Course</th><th scope="col">Place</th><th scope="col">Time</th><th scope="col">Level</th></tr></thead><tbody>
-
-  <tr>
-    <td data-label="Year">2025</td>
-    <td data-label="Meet"><span class="fi fi-ch" role="img" aria-label="Switzerland"></span> Swiss Open Modern Pentathlon<span class="muted small"> &middot; Bern</span></td>
-    <td data-label="Course">SCM</td><td data-label="Place">&ndash;</td>
-    <td data-label="Time">1:07.45</td>
-    <td data-label="Level">Masters</td>
-  </tr>
-<tr><td data-label="Year">2012</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Spanish National Championship<span class="muted small"> &middot; Terrassa</span></td>
-  <td data-label="Course">LCM</td><td data-label="Place">&ndash;</td>
-  <td data-label="Time">53.04 <b class="pb" title="Personal best in this course">PB</b></td>
-  <td data-label="Level">National</td></tr>
-<tr><td data-label="Year">2011</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Copa de Clubs Division II<span class="muted small"> &middot; Castellón</span></td>
-  <td data-label="Course">SCM</td><td data-label="Place">&ndash;</td>
-  <td data-label="Time">51.04 <b class="pb" title="Personal best in this course">PB</b></td>
-  <td data-label="Level">Regional</td></tr>
-</tbody>
-</table>
+<section id="free100" class="event" data-event>
+  <h3>100m Freestyle</h3>
+  <div class="table-wrap">
+  <table class="results">
+    <thead><tr><th scope="col">Year</th><th scope="col">Meet</th><th scope="col">Course</th><th scope="col">Place</th><th scope="col">Time</th><th scope="col">Level</th></tr></thead>
+    <tbody>
+<tr data-course="SCM"><td class="yr">2025</td><td class="meet"><span class="fi fi-ch" role="img" aria-label="Switzerland"></span>Swiss Open Modern Pentathlon<span class="loc">Bern</span></td><td class="crs">SCM</td><td class="pl">–</td><td class="time">1:07.45</td><td class="lvl">Masters</td></tr>
+<tr data-course="LCM"><td class="yr">2012</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Spanish National Championship<span class="loc">Terrassa</span></td><td class="crs">LCM</td><td class="pl">–</td><td class="time">53.04<span class="pbtag" title="Personal best in this course">PB</span></td><td class="lvl">National</td></tr>
+<tr data-course="SCM"><td class="yr">2011</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Copa de Clubs Division II<span class="loc">Castellón</span></td><td class="crs">SCM</td><td class="pl">–</td><td class="time">51.04<span class="pbtag" title="Personal best in this course">PB</span></td><td class="lvl">Regional</td></tr>
+    </tbody>
+  </table>
+  <div class="empty-note">No results in this course.</div>
+  </div>
 </section>
-
-<section id="free50" class="event">
-<h3>50m Freestyle</h3>
-<table class="results"><thead><tr><th scope="col">Year</th><th scope="col">Meet</th><th scope="col">Course</th><th scope="col">Place</th><th scope="col">Time</th><th scope="col">Level</th></tr></thead><tbody>
-<tr><td data-label="Year">2014</td>
-  <td data-label="Meet"><span class="fi fi-us" role="img" aria-label="United States"></span> GLIAC Championships<span class="muted small"> &middot; Geneva, Ohio</span></td>
-  <td data-label="Course">SCY</td><td data-label="Place">10th</td>
-  <td data-label="Time">20.91 <b class="pb" title="Personal best in this course">PB</b></td>
-  <td data-label="Level">Regional</td></tr>
-<tr><td data-label="Year">2013</td>
-  <td data-label="Meet"><span class="fi fi-us" role="img" aria-label="United States"></span> GLIAC Championships<span class="muted small"> &middot; Canton, Ohio</span></td>
-  <td data-label="Course">SCY</td><td data-label="Place">10th</td>
-  <td data-label="Time">21.12</td>
-  <td data-label="Level">Regional</td></tr>
-<tr><td data-label="Year">2011</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Copa de Clubs Division II<span class="muted small"> &middot; Castellón</span></td>
-  <td data-label="Course">SCM</td><td data-label="Place">&ndash;</td>
-  <td data-label="Time">23.76 <b class="pb" title="Personal best in this course">PB</b></td>
-  <td data-label="Level">Regional</td></tr>
-<tr><td data-label="Year">2010</td>
-  <td data-label="Meet"><span class="fi fi-es" role="img" aria-label="Spain"></span> Valencian Community Championship<span class="muted small"> &middot; València</span></td>
-  <td data-label="Course">LCM</td><td data-label="Place">&ndash;</td>
-  <td data-label="Time">24.62 <b class="pb" title="Personal best in this course">PB</b></td>
-  <td data-label="Level">Regional</td></tr>
-</tbody>
-</table>
+<section id="free50" class="event" data-event>
+  <h3>50m Freestyle</h3>
+  <div class="table-wrap">
+  <table class="results">
+    <thead><tr><th scope="col">Year</th><th scope="col">Meet</th><th scope="col">Course</th><th scope="col">Place</th><th scope="col">Time</th><th scope="col">Level</th></tr></thead>
+    <tbody>
+<tr data-course="SCY"><td class="yr">2014</td><td class="meet"><span class="fi fi-us" role="img" aria-label="United States"></span>GLIAC Championships<span class="loc">Geneva, Ohio</span></td><td class="crs">SCY</td><td class="pl">10th</td><td class="time">20.91<span class="pbtag" title="Personal best in this course">PB</span></td><td class="lvl">Regional</td></tr>
+<tr data-course="SCY"><td class="yr">2013</td><td class="meet"><span class="fi fi-us" role="img" aria-label="United States"></span>GLIAC Championships<span class="loc">Canton, Ohio</span></td><td class="crs">SCY</td><td class="pl">10th</td><td class="time">21.12</td><td class="lvl">Regional</td></tr>
+<tr data-course="SCM"><td class="yr">2011</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Copa de Clubs Division II<span class="loc">Castellón</span></td><td class="crs">SCM</td><td class="pl">–</td><td class="time">23.76<span class="pbtag" title="Personal best in this course">PB</span></td><td class="lvl">Regional</td></tr>
+<tr data-course="LCM"><td class="yr">2010</td><td class="meet"><span class="fi fi-es" role="img" aria-label="Spain"></span>Valencian Community Championship<span class="loc">València</span></td><td class="crs">LCM</td><td class="pl">–</td><td class="time">24.62<span class="pbtag" title="Personal best in this course">PB</span></td><td class="lvl">Regional</td></tr>
+    </tbody>
+  </table>
+  <div class="empty-note">No results in this course.</div>
+  </div>
 </section>
 
 </main>
 
+<!--<footer class="site-footer">
+  <span>Lucas Fernández Vilanova</span>
+  <span>© 2026</span>
+</footer>-->
+<script>
+(function () {
+  var bar = document.getElementById('filters');
+  if (!bar) return;
+  bar.hidden = false;
+  var buttons = bar.querySelectorAll('button');
+  function apply(f) {
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.f === f ? 'true' : 'false'); });
+    document.querySelectorAll('[data-event]').forEach(function (sec) {
+      var shown = 0;
+      sec.querySelectorAll('tbody tr').forEach(function (tr) {
+        var ok = f === 'all' || tr.dataset.course === f;
+        tr.hidden = !ok;
+        if (ok) shown++;
+      });
+      sec.querySelector('table').style.display = shown ? '' : 'none';
+      sec.querySelector('.empty-note').style.display = shown ? 'none' : 'block';
+    });
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { apply(b.dataset.f); }); });
+})();
+</script>
 </body>
 </html>
